@@ -18,3 +18,4 @@
 .hero-support{margin-top:14px}.bmc-button{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px 10px 16px;border-radius:12px;background:#ffdd00;color:#111827;font-size:16px;font-weight:700;letter-spacing:-.01em;border:1px solid #00000020;box-shadow:0 4px 18px #ffdd0026;transition:transform .15s,box-shadow .15s}.bmc-button:hover{transform:translateY(-1px);box-shadow:0 8px 26px #ffdd0040}.bmc-cup{font-size:20px;line-height:1}
 @media(prefers-reduced-motion:reduce){.bmc-button{transition:none}.bmc-button:hover{transform:none}}
 @media(max-width:620px){.header-inner nav{flex-wrap:wrap;row-gap:4px}.header-inner nav a{white-space:nowrap}}
+.hero-image img{border-radius:0;box-shadow:none;filter:drop-shadow(0 24px 48px #000a)}.gallery img,.gallery-ipad img{aspect-ratio:auto;background:none;border:0;border-radius:0;filter:drop-shadow(0 18px 36px #0008)}
